@@ -1,0 +1,7 @@
+Convenience Store Inventory Manager
+Written by: Ben
+
+Purpose Statement:
+Convenience stores need manage inventory, keep track of stock after sales,
+and know the total value of what is still on the shelves.
+This program solves those problems by giving employees a console application to manage inventory.
